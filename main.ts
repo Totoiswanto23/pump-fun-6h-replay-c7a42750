@@ -56,7 +56,10 @@ const CFG = {
   gradStakeSol: 0.06,
   // sizing: deliberately tiny -- on the dev window the per-trade edge
   // is thin and mostly eaten by fees, so bigger tickets mostly
-  // multiply the fee bleed
+  // multiply the fee bleed. Dev grades at 0.07/0.05/0.035 base stake
+  // gave net PnL -0.056/-0.043/-0.039 SOL with the same 60 round
+  // trips, so the smallest ticket that still clears the guardrail's
+  // 0.01 SOL round-trip bar with room to spare is the one kept.
   baseStakeSol: 0.035,
   probeStakeSol: 0.02,
   maxStakeSol: 0.06,
